@@ -1,334 +1,138 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:0891B2&height=220&section=header&text=LE%20MINH%20QUANG&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20AI%20%26%20FULL-STACK%20DEVELOPMENT&descSize=13&descAlignY=58&animation=fadeIn" />
+# Hey there! I'm Quang 👋
 
-<a href="https://minhquang.site">
-<img src="https://img.shields.io/badge/PORTFOLIO-Visit%20Website-38BDF8?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-<a href="mailto:leminhquang.2992@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-Get%20in%20Touch-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://github.com/gwang08">
-<img src="https://img.shields.io/badge/GITHUB-gwang08-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+### `Software Engineer` | `Full-Stack Development` | `AI & Automation` | `DevOps`
 
-<br/>
+[![Portfolio](https://img.shields.io/badge/Portfolio-minhquang.site-000?style=for-the-badge&logo=vercel&logoColor=white)](https://minhquang.site)
+[![Gmail](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:leminhquang.2992@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-gwang08-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gwang08)
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Production-Ready+AI+Systems;Full-Stack+TypeScript+%26+Python;AI+Agents+%7C+Automation+%7C+Trading+Systems;From+Architecture+to+Production+Deployment" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&width=650&lines=Building+Production+AI+Agents;Full-Stack+TypeScript+%26+Python;AI+Integration+%26+Automation;Turning+Ideas+Into+Production+Systems" alt="Typing SVG" />
 
 </div>
 
 ---
 
-<h2 align="center">⚡ Engineering Impact</h2>
+## About Me
 
-<div align="center">
+- Full-stack software engineer experienced in frontend, backend, AI integration, automation, and DevOps.
+- Built and operated production trading platforms with **30 monthly paying users**.
+- Integrated **57 LLM tool-calling functions and 48 MCP tools** into production AI agents used daily by hotel staff.
+- Delivered production systems across AI automation, crypto trading, hospitality SaaS, and multi-chain analytics.
+- Focused on end-to-end product delivery, performance optimization, and reliable production infrastructure.
 
-<table>
-<tr>
-<td align="center" width="25%">
-<img src="https://img.shields.io/badge/30-7C3AED?style=for-the-badge"/>
-<br/><b>Paying Users</b>
-<br/><sub>Marlin platform</sub>
-</td>
-<td align="center" width="25%">
-<img src="https://img.shields.io/badge/57-2563EB?style=for-the-badge"/>
-<br/><b>LLM Functions</b>
-<br/><sub>Production AI agents</sub>
-</td>
-<td align="center" width="25%">
-<img src="https://img.shields.io/badge/48-0891B2?style=for-the-badge"/>
-<br/><b>MCP Tools</b>
-<br/><sub>AI tool orchestration</sub>
-</td>
-<td align="center" width="25%">
-<img src="https://img.shields.io/badge/1500%2B-059669?style=for-the-badge"/>
-<br/><b>Automated Tests</b>
-<br/><sub>Hotel PMS</sub>
-</td>
-</tr>
-</table>
+## Core Skills
 
-</div>
+- **Frontend:** JavaScript, TypeScript, React, Next.js, Vue.js, HTML5, CSS3, Tailwind CSS
+- **Backend:** Node.js, NestJS, Python, FastAPI, Hono, RESTful APIs, PostgreSQL, Prisma, Redis / BullMQ
+- **AI & Machine Learning:** Gemini API, Claude Code, LLM Tool Calling, MCP Servers, Prompt Engineering, scikit-learn, LightGBM
+- **Testing:** Jest, Supertest, React Testing Library, Vitest, pytest
+- **Infrastructure & DevOps:** Linux, Bash, Docker, DigitalOcean VPS, AWS S3, GitHub Actions CI/CD, Vercel, PM2, Nginx, Caddy
 
 ---
 
-## 👨‍💻 About Me
+## Work Experience
 
-```yaml
-name: Le Minh Quang
-role: Software Engineer
-location: Ho Chi Minh City, Vietnam
+### Full-Stack Developer — PAA Holding
+`Oct 2026 – Present`
 
-focus:
-  - Full-Stack Development
-  - AI Agents & LLM Integration
-  - Backend Architecture
-  - Automation & DevOps
+- Delivered **2 production AI automation systems** for business operations.
+- Built a WhatsApp expense-tracking bot using Node.js, Baileys, Gemini Flash, and Google Sheets/Drive API, converting natural-language messages and bill photos into structured expense records.
+- Implemented multi-tenant workspaces, automated daily summaries, sequential write queues, image deduplication, AI fallback chains, and automatic reconnection.
+- Developed a Lao–Vietnamese speech-to-speech PWA using React 19, TypeScript, Zustand, and Hono.
+- Implemented secure API proxying, multimodal speech recognition, translation, and audio processing with approximately **169 Vitest tests**.
 
-currently_building:
-  - AI-powered trading systems
-  - Production AI automation
-  - Business-oriented SaaS products
+### Freelance Full-Stack Developer — Self-Employed
+`Dec 2025 – Present`
 
-engineering_philosophy: "Build it. Ship it. Measure it. Improve it."
-```
+*Long-term engagement with a single client — building, shipping, and operating production systems.*
 
-## 🛠️ Technology Arsenal
+**BinaGun — AI Crypto Trading Platform**
 
-<div align="center">
+- Built a Binance Alpha AI trading ecosystem using Next.js, FastAPI, Python, and PostgreSQL.
+- Developed a non-custodial Agentic Wallet architecture that executes trades through user-connected wallet sessions without holding private keys.
+- Built Telegram bot integration, AI trading signals, automated execution, and two Next.js applications.
+- Implemented LightGBM entry filtering and weekly champion–challenger self-improvement with AUC-gated evaluation and automatic rollback.
+- Backtested strategy: **+13.6% per trade, 52% win rate, and -7% maximum drawdown**.
 
-### Frontend
+**Marlin — AI Futures Trading Platform**
 
-<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vue,tailwind,html,css&theme=dark" />
+- Built and operated an automated AI futures trading platform across **OKX, Bybit, and BingX**.
+- Developed AI signal analysis, automated execution, position management, risk controls, and real-time dashboard.
+- Reached **30 monthly paying users**.
 
-### Backend & Database
+**Production Performance & Infrastructure**
 
-<img src="https://skillicons.dev/icons?i=nodejs,nestjs,python,fastapi,postgres,redis,prisma&theme=dark" />
+- Optimized BinaGun landing/API latency from **5–10s to p50 183ms, p95 254ms, and p99 280ms** (20–35× faster).
+- Root-caused backend cache failures, implemented edge caching and stale-while-revalidate, and reduced page weight from **28MB to 6MB**.
+- Migrated two Next.js applications from Vercel to a self-hosted VPS using Caddy and PM2 with zero downtime.
+- Optimized PostgreSQL with a composite index, eliminating **3,462 sequential scans** and reducing query execution from **10.9s to 144ms (75× faster)**.
+- Implemented CAS-based order state management, HMAC sessions, proxy path whitelisting, and constant-time API key verification.
 
-### AI & Machine Learning
+**Telegram Bot Development**
 
-<img src="https://skillicons.dev/icons?i=pytorch,sklearn&theme=dark" />
+- Built and maintained **8+ production Telegram bots** using NestJS, Telegraf, Prisma, and PostgreSQL.
+- Integrated Gemini AI for automated customer support and intent detection.
+- Developed onboarding workflows, lead funnels, drip campaigns, and Google Sheets reporting.
+- Built reusable token-based cloning and CI/CD workflows, reducing new bot setup from days to hours.
 
-<br/>
+**DEX Trading Analytics**
 
-<img src="https://img.shields.io/badge/Gemini%20API-4285F4?style=flat-square&logo=googlegemini&logoColor=white"/>
-<img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white"/>
-<img src="https://img.shields.io/badge/MCP%20Servers-8B5CF6?style=flat-square"/>
-<img src="https://img.shields.io/badge/LightGBM-22C55E?style=flat-square"/>
+- Built multi-chain DEX wallet and trader analytics using Python, FastAPI, and Next.js.
+- Developed trader performance metrics across **6 blockchain networks**, including PnL, win rate, and holding time.
+- Implemented Excel and Google Sheets exports with OAuth.
+- Added async rate limiting, reset-aware retries, and circuit-breaker fallback for unreliable upstream APIs.
 
-### Infrastructure & Testing
+### Junior Software Developer — B.Army
+`Nov 2025 – Sep 2026`
 
-<img src="https://skillicons.dev/icons?i=docker,linux,githubactions,aws,vercel,nginx,git,jest&theme=dark" />
+*Hong Kong-based Company · Hospitality SaaS*
 
-</div>
+- Main developer of a hotel Property Management System using NestJS, Prisma, PostgreSQL, Next.js App Router, and Tailwind CSS.
+- Developed multi-room booking, dynamic rate plans, PDF/Excel invoicing, and AWS S3 storage with an idempotent migration architecture.
+- Built a price-crawling pipeline across **4 OTAs**, including source-specific parsers, currency normalization, cross-source matching, and fixture-based testing.
+- Developed real-time rate synchronization using Socket.IO, BullMQ, and a Chrome MV3 extension.
+- Integrated Gemini AI tool-calling and MCP servers with Zod-guarded operations for hotel inventory, pricing, and booking workflows.
+- Maintained approximately **1,500 automated tests** across APIs, business logic, and frontend components.
 
----
+### Front-End Developer Intern — FPT Software
+`Jan 2025 – May 2025`
 
-## 🚀 Featured Products
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<h3 align="center">🐵 BinaGun</h3>
-
-<div align="center">
-<img src="https://img.shields.io/badge/AI-TRADING-8B5CF6?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/BINANCE-ALPHA-F0B90B?style=for-the-badge"/>
-</div>
-
-<br/>
-
-AI-powered crypto trading ecosystem featuring:
-
-- Non-custodial Agentic Wallet
-- AI-generated trading signals
-- LightGBM ML ranking
-- Automated trading execution
-- Champion–challenger learning
-
-**Backtesting Results**
-
-- +13.6% per trade
-- 52% win rate
-- -7% maximum drawdown
-
-<br/>
-
-<div align="center">
-<a href="https://binagun.io">
-<img src="https://img.shields.io/badge/EXPLORE-Binagun.io-8B5CF6?style=for-the-badge"/>
-</a>
-</div>
-
-</td>
-<td width="50%" valign="top">
-
-<h3 align="center">🐟 Marlin</h3>
-
-<div align="center">
-<img src="https://img.shields.io/badge/AI-FUTURES-06B6D4?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/MULTI-EXCHANGE-2563EB?style=for-the-badge"/>
-</div>
-
-<br/>
-
-Automated AI futures trading platform across:
-
-- OKX
-- Bybit
-- BingX
-
-**Core Features**
-
-- AI signal analysis
-- Automated execution
-- Position management
-- Risk management
-- Real-time dashboard
-
-**Product Traction**
-
-- 30 monthly paying users
-- Production trading platform
-
-<br/>
-
-<div align="center">
-<a href="https://marlin.website">
-<img src="https://img.shields.io/badge/EXPLORE-Marlin.website-06B6D4?style=for-the-badge"/>
-</a>
-</div>
-
-</td>
-</tr>
-</table>
+- Developed React.js interfaces for an AI chatbot product backed by vector-database retrieval.
+- Collaborated with backend and AI teams to integrate retrieval-based features.
 
 ---
 
-## 💼 Professional Experience
+## Research & Publications
 
-<details open>
-<summary><b>🟣 PAA Holding — Full-Stack Developer</b> · Oct 2026 – Present</summary>
+**Evidence-Gated Self-Improvement in a Production Crypto Swing-Trading System: Rule Gates, Gradient Boosting, and an LLM Council**
 
-<br/>
+- Preprint published on SSRN (2026).
+- Research on evidence-gated strategy improvement, Gradient Boosting, and LLM-based trading evaluation.
 
-<img src="https://img.shields.io/badge/AI%20AUTOMATION-Production-8B5CF6?style=flat-square"/>
-
-`Node.js` `React 19` `TypeScript` `Gemini` `Google APIs` `Hono` `Vitest`
-
-- Delivered two production AI automation systems.
-- Built WhatsApp expense tracking with natural-language and receipt-image processing.
-- Developed Lao–Vietnamese speech-to-speech PWA.
-- Implemented reliability engineering, API security, and approximately 169 automated tests.
-
-</details>
-
-<details>
-<summary><b>🔵 Freelance — Full-Stack Developer</b> · Dec 2025 – Present</summary>
-
-<br/>
-
-`Next.js` `NestJS` `Python` `FastAPI` `PostgreSQL` `LightGBM` `Redis`
-
-- Built and operated BinaGun and Marlin trading platforms.
-- Developed 8+ production Telegram bots.
-- Built DEX analytics across 6 blockchain networks.
-- Reduced API latency from 5–10s to p50 183ms.
-- Improved a PostgreSQL query from 10.9s to 144ms.
-
-</details>
-
-<details>
-<summary><b>🟢 B.Army — Junior Software Developer</b> · Nov 2025 – Sep 2026</summary>
-
-<br/>
-
-`NestJS` `Next.js` `Prisma` `PostgreSQL` `BullMQ` `Socket.IO` `Gemini`
-
-- Main developer of a hotel Property Management System.
-- Built multi-room booking and dynamic pricing.
-- Developed OTA price crawling across 4 platforms.
-- Integrated Gemini AI and MCP tools for hotel operations.
-- Maintained approximately 1,500 automated tests.
-
-</details>
-
-<details>
-<summary><b>⚪ FPT Software — Front-End Developer Intern</b> · Jan 2025 – May 2025</summary>
-
-<br/>
-
-`React.js` `AI Chatbot` `Vector Database`
-
-- Developed React.js interfaces for an AI chatbot product.
-- Collaborated with backend and AI teams on retrieval-based features.
-
-</details>
+[![SSRN](https://img.shields.io/badge/Read_Paper-SSRN-154881?style=flat-square)](https://doi.org/10.2139/ssrn.7690438)
 
 ---
 
-## 🔬 Research & Publications
+## Education
 
-<div align="center">
+**FPT University** · B.Eng. Software Engineering
 
-<img src="https://img.shields.io/badge/RESEARCH-2026-8B5CF6?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/PREPRINT-SSRN-154881?style=for-the-badge"/>
+`Oct 2022 – May 2026` · GPA: **3.1/4.0**
 
-</div>
-
-### Evidence-Gated Self-Improvement in a Production Crypto Swing-Trading System
-
-*Rule Gates, Gradient Boosting, and an LLM Council*
-
-Research on evidence-gated strategy improvement, machine learning, and LLM-based trading evaluation.
-
-<div align="center">
-
-<a href="https://doi.org/10.2139/ssrn.7690438">
-<img src="https://img.shields.io/badge/READ%20PAPER-SSRN-154881?style=for-the-badge"/>
-</a>
-
-</div>
-
----
-
-## 🎓 Education
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/FPT%20UNIVERSITY-Software%20Engineering-F36F21?style=for-the-badge"/>
-
-</div>
-
-**B.Eng. Software Engineering**
-
-`Oct 2022 – May 2026`
-
-- GPA: 3.1/4.0
 - Excellent Student of Trimester (2024, 2026)
 - TOEIC 635
 - Mandarin Chinese: HSK 2 (studying)
 
 ---
 
-## 📊 GitHub Activity
-
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=gwang08&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=A78BFA&text_color=C9D1D9" />
+[![Email](https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:leminhquang.2992@gmail.com)
+[![Portfolio](https://img.shields.io/badge/My_Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white)](https://minhquang.site)
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gwang08&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" />
-
-<br/>
-
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=gwang08&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=A78BFA&currStreakLabel=38BDF8" />
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=gwang08&color=38BDF8&style=for-the-badge&label=PROFILE+VIEWS" />
-
-</div>
-
----
-
-<div align="center">
-
-### Building products. Solving real problems. Shipping to production.
-
-<br/>
-
-<a href="https://minhquang.site">
-<img src="https://img.shields.io/badge/PORTFOLIO-38BDF8?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-<a href="mailto:leminhquang.2992@gmail.com">
-<img src="https://img.shields.io/badge/LET'S%20CONNECT-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:312E81,100:0F172A&height=100&section=footer"/>
+<img src="https://komarev.com/ghpvc/?username=gwang08&color=6C63FF&style=flat-square&label=Profile+Views" alt="Profile Views" />
 
 </div>
