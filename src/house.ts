@@ -1,5 +1,5 @@
 // house.svg: a Saigon tube house cut in half. One floor per job, the newest on top, university as the foundation.
-// The lift stops at every floor on the way up. Skyline behind the roof: GitHub activity, one building per week.
+// The lift starts at the top and stops at every floor on the way down, the way the page is read. Skyline behind the roof: GitHub activity, one building per week.
 import { BLUE, INK, PINK, RED, W, WHITE, YELLOW, at, box, disc, fit, lines, n1, shape, stroke, svg, text, width, wrap } from './draw.ts';
 import { scenes } from './scenes.ts';
 import type { Activity, CV, Floor, Room } from './types.ts';
@@ -123,14 +123,14 @@ function lift(top: number, ground: number, stops: number[], css: string[]): stri
   let ties = '';
   for (let y = top + 50; y < ground; y += 64) ties += `M${a + 9} ${y}H${b - 9}`;
   o.push(stroke(ties, '#38234a', 3));
-  // Timetable, in seconds. The ride starts at street level, which is the last stop in the list.
-  const MOVE = 1.5, STAY = 1.5, BACK = 3, T = n * STAY + (n - 1) * MOVE + BACK;
+  // Timetable, in seconds. The ride starts at the newest job, goes down to the street, then straight back up.
+  const MOVE = 1.5, STAY = 3, BACK = 3, T = n * STAY + (n - 1) * MOVE + BACK;
   const pct = (t: number) => `${(t / T * 100).toFixed(2)}%`, offset = (f: number) => `{transform:translateY(${n1(stops[f] - stops[0])}px)}`;
-  const ride = [...stops.keys()].reverse();
-  css.push(`.car{animation:ride ${T}s ease-in-out infinite}@keyframes ride{${ride.map((f, k) => `${pct(k * (STAY + MOVE))},${pct(k * (STAY + MOVE) + STAY)}${offset(f)}`).join('')}100%${offset(n - 1)}}`);
+  const ride = [...stops.keys()];
+  css.push(`.car{animation:ride ${T}s ease-in-out infinite}@keyframes ride{${ride.map((f, k) => `${pct(k * (STAY + MOVE))},${pct(k * (STAY + MOVE) + STAY)}${offset(f)}`).join('')}100%${offset(0)}}`);
   const lamps: string[] = [];
   ride.forEach((f, k) => {
-    const t = k * (STAY + MOVE), y = stops[f] - 138, lamp = `lamp${f}`, label = k ? String(k) : 'G';
+    const t = k * (STAY + MOVE), y = stops[f] - 138, lamp = `lamp${f}`, label = f === n - 1 ? 'G' : String(n - 1 - f);
     css.push(`.${lamp}{opacity:0;animation:${lamp} ${T}s step-end infinite}@keyframes ${lamp}{0%{opacity:${k ? 0 : 1}}${k ? `${pct(t)}{opacity:1}` : ''}${pct(t + STAY)}{opacity:0}}`);
     lamps.push(disc(mid, y, 20, '#4d3560', 0), text(label, 'sign', 20, mid, y + 7, WHITE, 'middle'), `<g class="${lamp}">${disc(mid, y, 20, YELLOW, 0)}${text(label, 'sign', 20, mid, y + 7, INK, 'middle')}</g>`);
   });

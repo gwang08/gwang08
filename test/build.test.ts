@@ -46,3 +46,13 @@ test('the README holds every job as text, newest first', () => {
   assert.deepEqual(at, [...at].sort((x, y) => x - y));
   assert.ok(plateWidths(['a', 'bb', 'ccc']).reduce((x, y) => x + y, 0) <= 100);
 });
+
+test('the lift starts at the top floor, only goes down, then returns', () => {
+  const ride = house(cv(), null).match(/@keyframes ride\{(.*?\})\}/)![1];
+  const ys = [...ride.matchAll(/translateY\((-?[\d.]+)px\)/g)].map((m) => Number(m[1]));
+  assert.equal(ys.length, cv().floors.length + 1);
+  assert.equal(ys[0], 0);
+  assert.equal(ys.at(-1), 0);
+  const down = ys.slice(0, -1);
+  assert.ok(down.every((y, i) => !i || y > down[i - 1]));
+});
