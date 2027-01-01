@@ -1,0 +1,13 @@
+{
+  "name": "gwang08",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Profile README drawn as a Saigon tube house, generated from cv.json",
+  "type": "module",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "build": "node src/build.ts",
+    "test": "node --test"
+  },
+  "dependencies": { "opentype.js": "2.0.2" }
+}

@@ -1,0 +1,120 @@
+{
+  "name": "Le Minh Quang",
+  "sign": ["LE MINH", "QUANG"],
+  "title": "Software Engineer",
+  "tagline": ["Full-stack software engineer", "Ho Chi Minh City"],
+  "profile": [
+    "Full-stack software engineer experienced across frontend, backend, AI integration and automation: end-to-end delivery from database design and REST APIs to UI, testing, CI/CD and cloud deployment.",
+    "Built and operated a trading platform with 30 monthly paying users; shipped production AI agents (57 LLM tool-calling functions, 48 MCP tools) used daily by hotel staff via WhatsApp and Telegram."
+  ],
+  "floors": [
+    {
+      "company": "CTMEDTECH",
+      "role": "Software Engineer (Forward Deployed Engineer)",
+      "from": "Jan 2027",
+      "to": "Present",
+      "wall": "plaster",
+      "rooms": [{ "scene": "moveIn", "size": "scene" }],
+      "details": []
+    },
+    {
+      "company": "PAA Holding",
+      "role": "Full-Stack Developer",
+      "from": "Oct 2026",
+      "to": "Present",
+      "wall": "yellow",
+      "rooms": [
+        { "scene": "expenseBot", "size": "half", "title": "WhatsApp expense bot", "text": "Chat messages and bill photos become rows in Google Sheets." },
+        { "scene": "translator", "size": "half", "title": "Lao–Vietnamese voice", "text": "Speech-to-speech web app, installable on iOS and Android." }
+      ],
+      "details": [
+        "WhatsApp expense-tracking bot (Node.js, Baileys, Gemini Flash, Google Sheets/Drive API): natural-Vietnamese messages and bill photos parsed to structured JSON and appended to per-user Sheets, with daily 23:59 summaries, multi-tenant workspaces and a trip-log mode for container drivers.",
+        "Reliability: sequential per-chat write queues, SHA-1 image dedup, Gemini fallback chain, auto-reconnect with rotating proxies, Telegram ops alerts.",
+        "Lao–Vietnamese speech-to-speech PWA: React 19, TypeScript strict, Zustand, Hono proxy on a VPS so the API key never reaches the browser, single-call multimodal STT and translation, ~169 Vitest tests."
+      ]
+    },
+    {
+      "company": "Freelance",
+      "role": "Full-Stack Developer, self-employed",
+      "from": "Dec 2025",
+      "to": "Present",
+      "wall": "indigo",
+      "rooms": [
+        { "scene": "tradingDesk", "size": "wide", "title": "binagun.io", "text": "Binance Alpha AI trading platform. The bot trades on the user's own wallet session and never holds private keys." },
+        { "scene": "futures", "size": "half", "title": "AI futures bot", "text": "Runs on OKX, Bybit and BingX. 30 monthly paying users." },
+        { "scene": "botShelf", "size": "half", "title": "8+ production bots", "text": "Setting up a new one went from days to hours." },
+        {
+          "scene": "race", "size": "race", "title": "Making binagun.io fast",
+          "bars": [
+            { "label": "Heaviest endpoint", "before": 5200, "after": 400, "was": "5.2 s", "now": "0.4 s" },
+            { "label": "Next heaviest", "before": 4000, "after": 73, "was": "4.0 s", "now": "73 ms" },
+            { "label": "Query, after one index", "before": 10900, "after": 144, "was": "10.9 s", "now": "144 ms" }
+          ]
+        },
+        { "scene": "chains", "size": "half", "title": "DEX analytics", "text": "Holders and traders compared across 6 chains." },
+        { "scene": "serverRoom", "size": "half", "title": "33 scheduled jobs", "text": "Moved to their own worker. Restarts catch up on missed runs." }
+      ],
+      "details": [
+        "AI futures trading bot over 3 exchange APIs (OKX, Bybit, BingX): signal analysis, position and risk management, automated fail-safes, real-time dashboard. Grew to 30 monthly paying users ([marlin.website](https://marlin.website)).",
+        "Binance Alpha AI trading platform ([binagun.io](https://binagun.io)): non-custodial Agentic Wallet, Telegram bot, 2 Next.js apps, FastAPI, PostgreSQL (75 tables, 33 scheduled jobs). Fee-adjusted backtest +13.6%/trade, 52% win rate, −7% max drawdown. Weekly champion–challenger self-improvement (AUC-gated, LightGBM entry filter, auto-rollback).",
+        "Performance: heaviest endpoints 5.2s to 0.4s (13×) and 4.0s to 73ms (55×); landing 5–10s to p95 254ms; page weight 28MB to 6MB; a composite index cut 3,462 seq scans (10.9s to 144ms, 75×).",
+        "Self-hosting: 33 scheduled jobs moved to a dedicated worker with a Postgres advisory-lock single-runner and heartbeat (health-check p99 200 to 96ms); Next.js apps off Vercel to Caddy + pm2 with zero-downtime deploys; CAS order state machine, HMAC sessions.",
+        "8+ production bots (NestJS, Telegraf, Prisma/PostgreSQL): onboarding, lead funnels, drip campaigns, Gemini auto-support. Token-only clone system and CI/CD cut new-bot setup from days to hours.",
+        "DEX trading analytics (FastAPI + Next.js): deduplicated holder/trader table across 6 chains, Excel and Google Sheets export, async rate limiter, reset-aware retry and circuit-breaker fallback."
+      ]
+    },
+    {
+      "company": "B.Army",
+      "role": "Junior Software Developer, hospitality SaaS",
+      "from": "Nov 2025",
+      "to": "Sep 2026",
+      "wall": "coral",
+      "rooms": [
+        { "scene": "reception", "size": "wide", "title": "Hotel management", "text": "Main developer. Multi-room booking, dynamic rates, invoices, and about 1,500 automated tests." },
+        { "scene": "rates", "size": "half", "title": "Live room rates", "text": "Crawled from 4 travel sites, pushed to a Chrome extension." },
+        { "scene": "toolWall", "size": "half", "title": "AI for hotel staff", "text": "57 LLM functions and 48 MCP tools, in use every day." }
+      ],
+      "details": [
+        "Hong Kong based company, [b.army](https://b.army). Main developer of a hotel PMS (NestJS, Prisma/PostgreSQL, Next.js App Router, Tailwind/shadcn): multi-room booking, dynamic rate plans, PDF/Excel invoicing, AWS S3 behind a swappable interface.",
+        "Price-crawling pipeline across 4 OTAs plus a Socket.IO/BullMQ engine pushing live rates to a Chrome MV3 extension.",
+        "AI layer (Gemini tool-calling, MCP servers, Zod-guarded writes); ~1,500 Jest/Supertest/RTL/Vitest tests."
+      ]
+    },
+    {
+      "company": "FPT Software",
+      "role": "Front-End Developer Intern",
+      "from": "Jan 2025",
+      "to": "May 2025",
+      "wall": "sky",
+      "rooms": [
+        { "scene": "shopfront", "size": "wide", "title": "AI chatbot interface", "text": "React front end for a chatbot that answers from a vector database." }
+      ],
+      "details": ["React.js interface for an AI chatbot product (vector-database-backed retrieval). Full-time, onsite in Ho Chi Minh City."]
+    }
+  ],
+  "foundation": {
+    "school": "FPT University",
+    "degree": "B.Eng. Software Engineering",
+    "from": "Oct 2022",
+    "to": "May 2026",
+    "stones": ["GPA 3.1 / 4.0", "Excellent Student 2024, 2026", "TOEIC 635", "Chinese HSK2, studying"]
+  },
+  "skills": [
+    { "name": "Frontend", "items": "JavaScript, TypeScript, React, Next.js, Vue.js, HTML5, CSS3, Tailwind CSS" },
+    { "name": "Backend", "items": "Node.js, NestJS, Python, FastAPI, REST API design, PostgreSQL and query optimization, Prisma, Redis, BullMQ" },
+    { "name": "AI", "items": "LLM integration (Gemini API, Claude Code), MCP and tool orchestration, scikit-learn, LightGBM" },
+    { "name": "Linux & Ops", "items": "VPS administration, Bash, Git, GitHub Actions, Docker, Vercel, PM2, Caddy, Nginx, AWS S3" },
+    { "name": "Testing", "items": "Jest, Supertest, React Testing Library, Vitest, pytest" }
+  ],
+  "paper": {
+    "title": "Evidence-Gated Self-Improvement in a Production Crypto Swing-Trading System: Rule Gates, Gradient Boosting, and an LLM Council",
+    "venue": "SSRN preprint, 2026",
+    "url": "https://doi.org/10.2139/ssrn.7690438"
+  },
+  "links": [
+    { "label": "minhquang.site", "file": "link-site", "url": "https://minhquang.site" },
+    { "label": "Read the paper", "file": "link-paper", "url": "https://doi.org/10.2139/ssrn.7690438" },
+    { "label": "Email me", "file": "link-email", "url": "mailto:leminhquang.2992@gmail.com" },
+    { "label": "0938 089 378", "file": "link-phone", "url": "tel:+84938089378" }
+  ]
+}

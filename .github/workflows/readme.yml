@@ -1,0 +1,42 @@
+name: Redraw profile
+
+# Redraws the images every day with fresh GitHub activity, and whenever cv.json or the code changes.
+# If a build fails nothing is committed, so the previous images stay up.
+on:
+  schedule:
+    - cron: "23 20 * * *"   # 03:23 in Ho Chi Minh City
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["cv.json", "src/**", "fonts/**", "package*.json", ".github/workflows/readme.yml"]
+
+concurrency:
+  group: redraw-profile
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit if something changed
+        run: |
+          git add README.md assets
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: redraw profile"
+          git pull --rebase
+          git push
