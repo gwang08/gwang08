@@ -24,7 +24,7 @@ Built and operated a trading platform with 30 monthly paying users; shipped prod
 
 ### PAA Holding
 
-**Full-Stack Developer**, Oct 2026 – Present
+**Full-Stack Developer**, Oct 2026 – Jan 2027
 
 - WhatsApp expense-tracking bot (Node.js, Baileys, Gemini Flash, Google Sheets/Drive API): natural-Vietnamese messages and bill photos parsed to structured JSON and appended to per-user Sheets, with daily 23:59 summaries, multi-tenant workspaces and a trip-log mode for container drivers.
 - Reliability: sequential per-chat write queues, SHA-1 image dedup, Gemini fallback chain, auto-reconnect with rotating proxies, Telegram ops alerts.

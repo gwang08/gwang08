@@ -21,7 +21,7 @@
       "company": "PAA Holding",
       "role": "Full-Stack Developer",
       "from": "Oct 2026",
-      "to": "Present",
+      "to": "Jan 2027",
       "wall": "yellow",
       "rooms": [
         { "scene": "expenseBot", "size": "half", "title": "WhatsApp expense bot", "text": "Chat messages and bill photos become rows in Google Sheets." },
