@@ -37,8 +37,10 @@ function sky(cv: CV, act: Activity | null): string {
   const top = Math.max(1, ...weeks), step = W / weeks.length;
   const bars = weeks.map((n, i) => { const h = 34 + 190 * Math.sqrt(n / top); return `M${n1(i * step)} ${ROOF + 10}v${n1(-h)}h${n1(step + .2)}v${n1(h)}z`; }).join('');
   o.push(`<path d="${bars}" fill="${PINK}"/>`);
-  o.push(text(cv.tagline[0], 'bold', 33, 40, 62, INK), text(cv.tagline[1], 'regular', 27, 40, 100, INK));
-  if (act) o.push(text(`${act.total.toLocaleString('en-US')} GitHub contributions in a year`, 'regular', 23, 40, 138, '#6b2f52'));
+  const [head, ...rest] = cv.tagline, room = 530;   // the crane starts at x = 590
+  o.push(text(head, 'sign', fit(head, 'sign', 40, room), 40, 62, INK));
+  rest.forEach((s, i) => o.push(text(s, i ? 'regular' : 'semi', fit(s, i ? 'regular' : 'semi', 26, room), 40, 102 + i * 36, INK)));
+  if (act) o.push(text(`${act.total.toLocaleString('en-US')} GitHub contributions in a year`, 'regular', 23, 40, 102 + rest.length * 36, '#6b2f52'));
   return o.join('');
 }
 

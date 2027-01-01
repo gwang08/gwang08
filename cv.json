@@ -2,7 +2,7 @@
   "name": "Le Minh Quang",
   "sign": ["LE MINH", "QUANG"],
   "title": "Software Engineer",
-  "tagline": ["Full-stack software engineer", "Ho Chi Minh City"],
+  "tagline": ["Full-stack software engineer", "AI agents · Trading systems · Automation", "Ho Chi Minh City"],
   "profile": [
     "Full-stack software engineer experienced across frontend, backend, AI integration and automation: end-to-end delivery from database design and REST APIs to UI, testing, CI/CD and cloud deployment.",
     "Built and operated a trading platform with 30 monthly paying users; shipped production AI agents (57 LLM tool-calling functions, 48 MCP tools) used daily by hotel staff via WhatsApp and Telegram."
